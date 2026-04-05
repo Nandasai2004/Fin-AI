@@ -1,0 +1,48 @@
+.mobile-frame {
+  width: 393px;
+  height: 852px;
+  background-color: var(--bg-dark);
+  border-radius: 40px;
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.5), inset 0 0 0 8px #000;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.status-bar {
+  padding: 14px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  z-index: 100;
+  position: relative;
+}
+
+.status-icons {
+  display: flex;
+  gap: 8px;
+}
+
+.mobile-content {
+  flex: 1;
+  position: relative;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-indicator {
+  width: 140px;
+  height: 5px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 100px;
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+}
